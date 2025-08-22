@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
-import img1 from '../assets/1.JPG';
-import img2 from '../assets/2.JPG';
-import img3 from '../assets/3.JPG';
+import img1 from '../assets/1.jpg';
+import img2 from '../assets/2.jpg';
+import img3 from '../assets/3.jpg';
 import { useNavigate } from 'react-router-dom';
 import ParticleBackground from '../components/ParticleBackground';
 
