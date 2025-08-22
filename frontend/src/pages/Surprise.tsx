@@ -2,7 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import confetti from 'canvas-confetti';
 import ParticleBackground from '../components/ParticleBackground';
-
+import song from '../assets/song.mp3';
 const Surprise: React.FC = () => {
   const navigate = useNavigate();
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -79,7 +79,7 @@ const Surprise: React.FC = () => {
     <div className="min-h-screen bg-gradient-to-br from-pink-200 via-pink-100 to-purple-100 relative overflow-hidden">
       <ParticleBackground />
       
-      {/* Background Music */}
+{/*       {/* Background Music */}
       <audio
         ref={audioRef}
         loop
@@ -88,7 +88,15 @@ const Surprise: React.FC = () => {
       >
         <source src="/src/assets/song.mp3" type="audio/mpeg" />
         Your browser does not support the audio element.
-      </audio>
+      </audio> */}
+    <audio
+  ref={audioRef}
+  loop
+  onPlay={() => setIsPlaying(true)}
+  onPause={() => setIsPlaying(false)}
+>
+  <source src={song} type="audio/mpeg" />
+</audio>
 
       <div className="relative z-10 flex flex-col items-center justify-center min-h-screen px-4 text-center">
         {/* Floating Balloons */}
